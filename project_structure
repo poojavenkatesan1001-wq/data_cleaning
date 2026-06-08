@@ -1,0 +1,7 @@
+data_cleaning/
+│
+├── data.csv
+├── main.py
+├── cleaned_data.csv
+├── requirements.txt
+└── README.md
